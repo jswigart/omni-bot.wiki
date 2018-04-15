@@ -1,6 +1,6 @@
 [[Development Logs]]
 
-* Supported Games
+# Supported Games
 * * [[Enemy Territory]]
 * * [[Return to Castle Wolfenstein]]
 * * [[Fortress Forever]]
