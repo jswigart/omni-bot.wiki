@@ -1,1 +1,1 @@
-[[images/rtcw.jpg|Return to Castle Wolfenstein]]
+<img src="https://github.com/jswigart/omni-bot/wiki/images/rtcw.jpg" width="300">
