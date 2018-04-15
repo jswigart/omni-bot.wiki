@@ -4,6 +4,7 @@
 * [[Installing]]
 
 # [[Reference]]
+* [[Command Console]]
 * [[Commands]]
 * [[Scripting]]
 * [[F.A.Q]]
