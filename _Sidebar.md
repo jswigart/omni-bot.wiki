@@ -1,7 +1,6 @@
-[[Common]]
+[[Development Logs]]
 
-[[Enemy Territory]]
-
-[[Return to Castle Wolfenstein]]
-
-[[Fortress Forever]]
+* Games
+* * [[Enemy Territory]]
+* * [[Return to Castle Wolfenstein]]
+* * [[Fortress Forever]]
