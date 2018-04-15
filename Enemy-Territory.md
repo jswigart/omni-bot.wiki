@@ -1,1 +1,1 @@
-[[https://github.com/jswigart/omni-bot/blob/master/images/et.jpg|alt=Enemy Territory]]
+<img src="https://github.com/jswigart/omni-bot/wiki/images/et.jpg" width="300">
