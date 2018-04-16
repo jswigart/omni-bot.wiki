@@ -1,8 +1,38 @@
-[[Development Logs]]
+# [[Development Logs]]
+
+# [[Getting Started]]
+* [[Installing]]
+
+# [[Reference]]
+* [[Command Console]]
+* [[Commands]]
+* [[Scripting]]
+* [[F.A.Q]]
+
+# Customizing Behavior
+* [[Creating Waypoints]]
+* [[Scripting Maps]]
+* [[Map Goals]]
+* [[Routing]]
+
+# Scripting API
+* [[Common]]
 
 # Supported Games
-* * [[Enemy Territory]]
-* * [[Return to Castle Wolfenstein]]
-* * [[Fortress Forever]]
-* * [[Doom 3]]
-* * [[Quake 4]]
+   * [[Enemy Territory]]
+     * [[Versions|ET Versions]]
+     * [[Script Reference|ET Scripting]]
+   * [[Return to Castle Wolfenstein]]
+     * [[Versions|RTCW Versions]]
+     * [[Script Reference|RTCW Scripting]]
+   * [[Fortress Forever]]
+     * [[Versions|FF Versions]]
+     * [[Script Reference|FF Scripting]]
+   * [[Doom 3]]
+     * [[Versions|D3 Versions]]
+     * [[Script Reference|D3 Scripting]]
+   * [[Quake 4]]
+     * [[Versions|Q4 Versions]]
+     * [[Script Reference|Q4 Scripting]]
+
+# Third Party Tools
