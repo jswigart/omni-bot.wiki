@@ -1,6 +1,7 @@
 # [[Development Logs]]
 
 # [[Getting Started]]
+* [[What is a bot?]]
 * [[Installing]]
 
 # [[Reference]]
