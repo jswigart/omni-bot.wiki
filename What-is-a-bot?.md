@@ -78,4 +78,4 @@ That's more or less a rundown of the goals and history of Omni-bot. Presently, d
 All feedback is taken into consideration. If you have ideas for improvement, or ideas that would simplify or expose more flexibility in the scripting, feel free to share them. Much of the scripting systems power got the way it is now from feedback from people that were using it. Many optimizations, many bug fixes, many functions, and many features were a direct result of user requests and questions about how to do something in particular.
 
 # What games does Omni-bot support?
-See [[Supported_Games]] for details.
+See [[Supported Games]] for details.
