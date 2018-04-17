@@ -8,6 +8,10 @@ In addition to vanilla etmain, Omni-bot has been integrated into some of the pop
 
 Since Enemy Territory was released for free, and at the time of Omni-bots primary development, was fairly popular, ET got the bulk of focus from the Omni-bot development team
 
+# [[Enemy Territory Fortress]]
+
+[ETF](http://www.moddb.com/mods/enemy-territory-fortress) is a team fortress mod that was built on the open sourced and freely playable Enemy Territory engine.
+
 # [[Fortress Forever]]
 
 [Fortress Forever](http://store.steampowered.com/app/253530/Fortress_Forever/) is a Team Fortress modification for [http://half-life2.com/ Half-life 2]. Omni-bot will come with the default installation for training and scrimmage purposes, with training scripts targeted to helping those that are new to Team Fortress, as it can be a difficult game to attract new players.
