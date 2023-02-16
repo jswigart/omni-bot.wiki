@@ -1,6 +1,6 @@
 Welcome to the omni-bot wiki!
 
-[Wiki](https://omnibot-enemy-territory.fandom.com/wiki/Omni-Bot_Enemy_Territory_Wiki)
+[Wiki](https://mygamingtalk.com/wiki/OMNIBOT_-_Enemy_Territory_Modification)
 
 [Forum](https://mygamingtalk.com/forums/forum/82-omnibot-development-and-discussion/)
 
